@@ -1,0 +1,26 @@
+---
+title: "Twicing"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Twicing}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>"
+)
+```
+
+```{r setup}
+library(doubler)
+```
+
+This is a simple package to double numbers. For example
+
+```{r}
+twice(2:10)
+```
+
